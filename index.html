@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar Atef Al Shemi | Full Stack MEAN Developer</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="عمر عاطف الشيمي - مطور ويب متكامل (MEAN Stack) متخصص في بناء تطبيقات ويب متقدمة باستخدام Angular و Node.js و Express و MongoDB.">
+    <meta name="keywords" content="عمر عاطف الشيمي, Omar Atef Al Shemi, MEAN Stack, Angular, Node.js, Developer, Full Stack, Portfolio, معرض أعمال">
+    <meta name="author" content="Omar Atef Al Shemi">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Reading Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-inner">
+            <div class="spinner"></div>
+            <div class="loader-text">OMAR.</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">
+                    <span class="logo-text">Omar</span>
+                    <span class="logo-dot">.</span>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link active" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+                    <a href="#about" class="nav-link" data-en="About" data-ar="عني">عني</a>
+                    <a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">المهارات</a>
+                    <a href="#projects" class="nav-link" data-en="Projects" data-ar="المشاريع">المشاريع</a>
+                    <a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">تواصل</a>
+                </div>
+
+                <div class="nav-controls">
+                    <!-- Theme Toggle -->
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    
+                    <!-- Language Toggle -->
+                    <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                        <span class="lang-text">EN</span>
+                    </button>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="particles" id="particles-js"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-up">
+                    <p class="hero-greeting" data-en="Hello, I'm" data-ar="مرحباً بك، أنا">مرحباً بك، أنا</p>
+                    <h1 class="hero-name" data-en="Omar Atef Al Shemi" data-ar="عمر عاطف الشيمي">عمر عاطف الشيمي</h1>
+                    <div class="hero-title">
+                        <span class="title-prefix" data-en="I'm a" data-ar="أعمل كـ">أعمل كـ</span>
+                        <span class="typed-text" id="typed"></span>
+                    </div>
+                    <p class="hero-description" data-en="Specialized Full Stack Developer (MEAN Stack) dedicated to building highly secure, scalable, and responsive web systems. I transform complex business logic into clean, robust code." data-ar="مطور ويب متكامل (MEAN Stack) متخصص في بناء أنظمة ويب متقدمة، آمنة ومقاومة للضغط. شغوف بتحويل الأفكار المعقدة والمنطق البرمجي إلى كود نظيف وتجربة مستخدم ممتازة.">
+                        مطور ويب متكامل (MEAN Stack) متخصص في بناء أنظمة ويب متقدمة، آمنة ومقاومة للضغط. شغوف بتحويل الأفكار المعقدة والمنطق البرمجي إلى كود نظيف وتجربة مستخدم ممتازة.
+                    </p>
+                    
+                    <!-- Info Grid (Reference-inspired) -->
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label" data-en="Availability" data-ar="الحالة الحالية">الحالة الحالية</span>
+                            <span class="info-val">
+                                <span class="status-dot"></span>
+                                <span data-en="Available for Freelance" data-ar="متاح للمشاريع والعمل">متاح للمشاريع والعمل</span>
+                            </span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-en="Focus" data-ar="التركيز الأساسي">التركيز الأساسي</span>
+                            <span class="info-val" data-en="High Performance & Security" data-ar="الأداء العالي والأمان">الأداء العالي والأمان</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-en="Main Stack" data-ar="بيئة العمل">بيئة العمل</span>
+                            <span class="info-val" data-en="MEAN Stack (Angular & Node)" data-ar="MEAN Stack (أنجولار ونود)">MEAN Stack (أنجولار ونود)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-en="Based In" data-ar="الموقع">الموقع</span>
+                            <span class="info-val" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">القاهرة، مصر</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span data-en="View Projects" data-ar="شاهد أعمالي">شاهد أعمالي</span>
+                            <i class="fas fa-code"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span data-en="Let's Talk" data-ar="تحدث معي">تحدث معي</span>
+                            <i class="fas fa-comments"></i>
+                        </a>
+                        <button class="btn btn-secondary" onclick="printPage()">
+                            <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">تحميل السيرة الذاتية</span>
+                            <i class="fas fa-download"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="hero-social">
+                        <a href="https://www.linkedin.com/in/omar-atef-al-shemi-79306536b" target="_blank" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/omar-atef-alshemi" target="_blank" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/201111262940" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="250">
+                    <div class="image-wrapper">
+                        <div class="image-background"></div>
+                        <div class="profile-img-container">
+                            <img src="images/profile.jpg" alt="Omar Atef Al Shemi" class="profile-img">
+                        </div>
+                        <div class="floating-card card-1">
+                            <i class="fas fa-bolt"></i>
+                            <span data-en="Clean Code" data-ar="كود نظيف">كود نظيف</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-shield-halved"></i>
+                            <span data-en="Fast & Secure" data-ar="سرعة وأمان">سرعة وأمان</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-layer-group"></i>
+                            <span data-en="Full Stack" data-ar="مطور متكامل">مطور متكامل</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-en="Overview" data-ar="نظرة عامة">نظرة عامة</span>
+                <h2 class="section-title" data-en="About Me" data-ar="معلومات عني">معلومات عني</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-stats">
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="4">0</h3>
+                        <p class="stat-label" data-en="Major Web Applications" data-ar="مشاريع ويب ضخمة">مشاريع ويب ضخمة</p>
+                    </div>
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-icon">
+                            <i class="fas fa-cubes"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="12">0</h3>
+                        <p class="stat-label" data-en="Core Technologies" data-ar="تقنيات برمجية">تقنيات برمجية</p>
+                    </div>
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="2200">0</h3>
+                        <p class="stat-label" data-en="Hours of Programming" data-ar="ساعة من البرمجة">ساعة من البرمجة</p>
+                    </div>
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 class="stat-number" data-count="100">0</h3>
+                        <p class="stat-label" data-en="Client Satisfaction" data-ar="نسبة رضا العملاء %">نسبة رضا العملاء %</p>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-up" data-aos-delay="400">
+                    <p data-en="I'm Omar Atef Al Shemi, a highly skilled Full Stack MEAN Developer who thrives on solving complicated software problems and crafting dynamic web systems. With deep expertise in frontend development using Angular and modern CSS architectures, paired with robust backend architectures using Node.js, Express, and MongoDB databases, I create complete web solutions that stand out." data-ar="أنا عمر عاطف الشيمي، مطور ويب متكامل (Full Stack MEAN Developer) أتميز بحل المشكلات البرمجية المعقدة وبناء أنظمة الويب التفاعلية. بفضل خبرتي العميقة في تطوير الواجهات الأمامية باستخدام Angular وأحدث تقنيات التصميم، بالتوازي مع خوادم قوية مبنية بـ Node.js و Express وقواعد بيانات MongoDB، أقدم حلولاً متكاملة ذات أداء عالي وقابلية توسع للمستقبل.">
+                        أنا عمر عاطف الشيمي، مطور ويب متكامل (Full Stack MEAN Developer) أتميز بحل المشكلات البرمجية المعقدة وبناء أنظمة الويب التفاعلية. بفضل خبرتي العميقة في تطوير الواجهات الأمامية باستخدام Angular وأحدث تقنيات التصميم، بالتوازي مع خوادم قوية مبنية بـ Node.js و Express وقواعد بيانات MongoDB، أقدم حلولاً متكاملة ذات أداء عالي وقابلية توسع للمستقبل.
+                    </p>
+                    <p data-en="My development philosophy is centered around scalability, user experience, and security. I pay close attention to building custom admin dashboards, configuring secure payment workflows, deploying automated multi-role authorization systems, and integrating OTP-based security protocols. I aim to write highly readable, clean code that translates into highly performant products." data-ar="تتمحور فلسفتي في التطوير حول الأداء العالي، وحماية البيانات، وسلاسة تجربة المستخدم. أهتم جداً ببناء لوحات تحكم متقدمة لإدارة الأنظمة، وإعداد بوابات الدفع الآمنة، وتطوير أنظمة الصلاحيات المتعددة وحماية الحسابات باستخدام المصادقة الثنائية (OTP). أسعى دائماً لكتابة كود نظيف وقابل للصيانة يسهل تطويره لاحقاً.">
+                        تتمحور فلسفتي في التطوير حول الأداء العالي، وحماية البيانات، وسلاسة تجربة المستخدم. أهتم جداً ببناء لوحات تحكم متقدمة لإدارة الأنظمة، وإعداد بوابات الدفع الآمنة، وتطوير أنظمة الصلاحيات المتعددة وحماية الحسابات باستخدام المصادقة الثنائية (OTP). أسعى دائماً لكتابة كود نظيف وقابل للصيانة يسهل تطويره لاحقاً.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-en="Capabilities" data-ar="القدرات الفنية">القدرات الفنية</span>
+                <h2 class="section-title" data-en="Technical Skills" data-ar="مهاراتي التقنية">مهاراتي التقنية</h2>
+            </div>
+            
+            <div class="skills-content">
+                <!-- Frontend Skills -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <i class="fas fa-desktop"></i>
+                        <h3 data-en="Frontend Development" data-ar="تطوير الواجهات الأمامية">تطوير الواجهات الأمامية</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-angular"></i>Angular</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-wind"></i>Tailwind CSS</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-bootstrap"></i>Bootstrap</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-js"></i>JavaScript / TypeScript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-html5"></i>HTML5 / CSS3</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Database -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3 data-en="Backend & Databases" data-ar="الخوادم وقواعد البيانات">الخوادم وقواعد البيانات</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-node-js"></i>Node.js</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-code"></i>Express.js</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-database"></i>MongoDB</span>
+                                <span class="skill-percentage">86%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="86"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-gears"></i>RESTful APIs Integration</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Principles -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-header">
+                        <i class="fas fa-toolbox"></i>
+                        <h3 data-en="Tools & Architecture" data-ar="الأدوات والمنهجيات">الأدوات والمنهجيات</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-git-alt"></i>Git Version Control</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fab fa-github"></i>GitHub Collab</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-file-code"></i>Clean Code & OOP</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-info-left"><i class="fas fa-shield-alt"></i>OTP & Security Protocols</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-en="My Portfolio" data-ar="معرض أعمالي">معرض أعمالي</span>
+                <h2 class="section-title" data-en="Featured Projects" data-ar="مشاريعي المميزة">مشاريعي المميزة</h2>
+            </div>
+
+            <!-- Project Filter -->
+            <div class="project-filter" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all" data-en="All Projects" data-ar="جميع المشاريع">جميع المشاريع</button>
+                <button class="filter-btn" data-filter="fullstack" data-en="Full Stack (MEAN)" data-ar="تطبيقات كاملة (MEAN)">تطبيقات كاملة (MEAN)</button>
+                <button class="filter-btn" data-filter="frontend" data-en="Frontend (HTML/CSS/JS)" data-ar="واجهات أمامية">واجهات أمامية</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: EduLearn -->
+                <div class="project-card fullstack" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/edulearn.png" alt="EduLearn Educational Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://edu-learn-frontend-self.vercel.app/" target="_blank" class="project-link" aria-label="Demo Link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/omar-atef-alshemi" target="_blank" class="project-link" aria-label="Github Repo">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title" data-en="EduLearn Platform" data-ar="منصة EduLearn التعليمية">منصة EduLearn التعليمية</h3>
+                            <span class="project-category" data-en="Full Stack" data-ar="مشاريع متكاملة">مشاريع متكاملة</span>
+                        </div>
+                        <p class="project-description" data-en="A comprehensive learning management platform integrated with a secure payment gateway. It features a unique revenue splitter (60% instructor / 40% admin), automated certificate generator, multi-panel dashboards (student, instructor, admin), and dual authentication with secure OTP validation codes." data-ar="منصة تعليمية متكاملة تشتمل على نظام دفع إلكتروني وإدارة مالية متقدمة. تتضمن نظام توزيع الأرباح تلقائياً (60% للمدرس، 40% للمنصة)، توليد تلقائي للشهادات عند إنهاء الكورسات، لوحات تحكم مخصصة (للطالب والمدرس والمدير)، ونظام حماية متطور بالمصادقة الثنائية OTP.">
+                            منصة تعليمية متكاملة تشتمل على نظام دفع إلكتروني وإدارة مالية متقدمة. تتضمن نظام توزيع الأرباح تلقائياً (60% للمدرس، 40% للمنصة)، توليد تلقائي للشهادات عند إنهاء الكورسات، لوحات تحكم مخصصة (للطالب والمدرس والمدير)، ونظام حماية متطور بالمصادقة الثنائية OTP.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-shield-halved"></i>
+                                <span data-en="OTP & Auth" data-ar="حماية OTP">حماية OTP</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-wallet"></i>
+                                <span data-en="Revenue Split" data-ar="توزيع الأرباح">توزيع الأرباح</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-certificate"></i>
+                                <span data-en="Certificates" data-ar="شهادات تلقائية">شهادات تلقائية</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://edu-learn-frontend-self.vercel.app/" target="_blank" class="project-card-btn project-card-btn-demo">
+                                <span data-en="Live Demo" data-ar="عرض حي">عرض حي</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/omar-atef-alshemi" target="_blank" class="project-card-btn project-card-btn-code">
+                                <span data-en="Code" data-ar="الكود">الكود</span>
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: DocSphere -->
+                <div class="project-card fullstack" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/docsphere.png" alt="DocSphere Medical Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://docsphere-one.vercel.app/" target="_blank" class="project-link" aria-label="Demo Link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/omar-atef-alshemi" target="_blank" class="project-link" aria-label="Github Repo">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title" data-en="DocSphere Platform" data-ar="منصة DocSphere الطبية">منصة DocSphere الطبية</h3>
+                            <span class="project-category" data-en="Full Stack" data-ar="مشاريع متكاملة">مشاريع متكاملة</span>
+                        </div>
+                        <p class="project-description" data-en="An advanced, feature-rich medical system hosting three responsive dashboards (Doctor, Patient, and Admin). It orchestrates doctor appointment booking, secure prescription handling, and custom auth structures with verification codes sent directly to emails for account recovery." data-ar="منظومة طبية متقدمة تشتمل على ثلاث لوحات تحكم متخصصة ومترابطة (للطبيب، المريض، والمدير العام). تتيح إدارة المواعيد بشكل فوري وحجز الكشوفات، توليد وإرسال الروشتات الطبية إلكترونياً، مع نظام مصادقة وحماية قوي عبر إرسال أكواد التحقق للبريد الإلكتروني.">
+                            منظومة طبية متقدمة تشتمل على ثلاث لوحات تحكم متخصصة ومترابطة (للطبيب، المريض، والمدير العام). تتيح إدارة المواعيد بشكل فوري وحجز الكشوفات، توليد وإرسال الروشتات الطبية إلكترونياً، مع نظام مصادقة وحماية قوي عبر إرسال أكواد التحقق للبريد الإلكتروني.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span data-en="3 Dashboards" data-ar="3 لوحات تحكم">3 لوحات تحكم</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-calendar-check"></i>
+                                <span data-en="Booking System" data-ar="حجز المواعيد">حجز المواعيد</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-file-prescription"></i>
+                                <span data-en="Prescriptions" data-ar="روشتات رقمية">روشتات رقمية</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://docsphere-one.vercel.app/" target="_blank" class="project-card-btn project-card-btn-demo">
+                                <span data-en="Live Demo" data-ar="عرض حي">عرض حي</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/omar-atef-alshemi" target="_blank" class="project-card-btn project-card-btn-code">
+                                <span data-en="Code" data-ar="الكود">الكود</span>
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Library System -->
+                <div class="project-card frontend" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <img src="images/library.png" alt="Library Management Interface">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://omar-atef-alshemi.github.io/Final-Project-/" target="_blank" class="project-link" aria-label="Demo Link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/omar-atef-alshemi/Final-Project-" target="_blank" class="project-link" aria-label="Github Repo">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title" data-en="Library Management" data-ar="نظام إدارة المكتبة">نظام إدارة المكتبة</h3>
+                            <span class="project-category" data-en="Frontend" data-ar="واجهات أمامية">واجهات أمامية</span>
+                        </div>
+                        <p class="project-description" data-en="A responsive, high-performance web interface designed for library catalogs. Created using vanilla HTML, CSS, and JS, it enables live search, advanced category filtering, dynamic catalog grid displays, and responsive layout for tablets and smartphones." data-ar="واجهة مستخدم تفاعلية متكاملة لإدارة وعرض الكتب في المكتبات الرقمية. تم بناؤها باستخدام اللغات الأساسية (HTML و CSS و JS) مع إتاحة البحث الفوري وتصفية الفئات وعرض ديناميكي متجاوب بالكامل مع كافة مقاسات الشاشات.">
+                            واجهة مستخدم تفاعلية متكاملة لإدارة وعرض الكتب في المكتبات الرقمية. تم بناؤها باستخدام اللغات الأساسية (HTML و CSS و JS) مع إتاحة البحث الفوري وتصفية الفئات وعرض ديناميكي متجاوب بالكامل مع كافة مقاسات الشاشات.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-book-open"></i>
+                                <span data-en="Book Catalog" data-ar="كتالوج الكتب">كتالوج الكتب</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-magnifying-glass"></i>
+                                <span data-en="Live Filtering" data-ar="فلترة وبحث فوري">فلترة وبحث فوري</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-expand"></i>
+                                <span data-en="Fluid Layout" data-ar="تجاوب تام">تجاوب تام</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://omar-atef-alshemi.github.io/Final-Project-/" target="_blank" class="project-card-btn project-card-btn-demo">
+                                <span data-en="Live Demo" data-ar="عرض حي">عرض حي</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/omar-atef-alshemi/Final-Project-" target="_blank" class="project-card-btn project-card-btn-code">
+                                <span data-en="Code" data-ar="الكود">الكود</span>
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Codex -->
+                <div class="project-card frontend" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-image">
+                        <img src="images/codex.png" alt="Codex Learning Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://omar-atef-alshemi.github.io/codex/" target="_blank" class="project-link" aria-label="Demo Link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/omar-atef-alshemi/codex" target="_blank" class="project-link" aria-label="Github Repo">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title" data-en="Codex Academy" data-ar="أكاديمية Codex">أكاديمية Codex</h3>
+                            <span class="project-category" data-en="Frontend" data-ar="واجهات أمامية">واجهات أمامية</span>
+                        </div>
+                        <p class="project-description" data-en="Interactive educational frontend UI highlighting course lists, structured curriculum guidelines, student learning progress bars, clean layout transitions, and high-fidelity mockups of user profile panels." data-ar="منصة واجهة أمامية تفاعلية لعرض البرامج والمناهج التعليمية. تركز على سهولة الملاحة، تتبع تقدم الطلاب من خلال شرائط التقدم الرسومية، سلاسة التنقل بين الصفحات، وتناسق الألوان لزيادة معدل تفاعل المتعلمين.">
+                            منصة واجهة أمامية تفاعلية لعرض البرامج والمناهج التعليمية. تركز على سهولة الملاحة، تتبع تقدم الطلاب من خلال شرائط التقدم الرسومية، سلاسة التنقل بين الصفحات، وتناسق الألوان لزيادة معدل تفاعل المتعلمين.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span data-en="Course Catalog" data-ar="كتالوج الكورسات">كتالوج الكورسات</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span data-en="Progress HUD" data-ar="مؤشر التقدم">مؤشر التقدم</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-palette"></i>
+                                <span data-en="Modern UI" data-ar="تصميم عصري">تصميم عصري</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://omar-atef-alshemi.github.io/codex/" target="_blank" class="project-card-btn project-card-btn-demo">
+                                <span data-en="Live Demo" data-ar="عرض حي">عرض حي</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/omar-atef-alshemi/codex" target="_blank" class="project-card-btn project-card-btn-code">
+                                <span data-en="Code" data-ar="الكود">الكود</span>
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-en="Get In Touch" data-ar="تواصل معي">تواصل معي</span>
+                <h2 class="section-title" data-en="Let's Work Together" data-ar="لنبدأ العمل معاً">لنبدأ العمل معاً</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <p class="contact-text" data-en="Do you have an outstanding app idea or a project that needs technical execution? I am available for new freelance roles and full-stack positions. Reach out and let's craft something amazing!" data-ar="هل لديك فكرة تطبيق مميزة أو مشروع يحتاج لتنفيذ تقني دقيق؟ أنا متاح للعمل البرمجي وتطوير الأنظمة المتكاملة. تواصل معي الآن ولنبنِ شيئاً رائعاً معاً!">
+                        هل لديك فكرة تطبيق مميزة أو مشروع يحتاج لتنفيذ تقني دقيق؟ أنا متاح للعمل البرمجي وتطوير الأنظمة المتكاملة. تواصل معي الآن ولنبنِ شيئاً رائعاً معاً!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method" onclick="window.open('https://www.linkedin.com/in/omar-atef-al-shemi-79306536b', '_blank')">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>LinkedIn</h4>
+                                <p>Omar Atef Al Shemi</p>
+                                <span class="copy-tooltip" data-en="Click to visit profile" data-ar="اضغط لزيارة الحساب">اضغط لزيارة الحساب</span>
+                            </div>
+                        </div>
+                        <div class="contact-method" onclick="window.open('https://wa.me/201111262940', '_blank')">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>WhatsApp</h4>
+                                <p dir="ltr">+20 111 126 2940</p>
+                                <span class="copy-tooltip" data-en="Click to open chat" data-ar="اضغط لبدء المحادثة">اضغط لبدء المحادثة</span>
+                            </div>
+                        </div>
+                        <div class="contact-method" onclick="window.open('https://github.com/omar-atef-alshemi', '_blank')">
+                            <div class="method-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>GitHub</h4>
+                                <p>omar-atef-alshemi</p>
+                                <span class="copy-tooltip" data-en="Click to check projects" data-ar="اضغط لمشاهدة المشاريع">اضغط لمشاهدة المشاريع</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" data-aos="fade-left" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder=" " required id="name">
+                        <label for="name" class="form-label" data-en="Your Name" data-ar="الاسم الكريم">الاسم الكريم</label>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder=" " required id="email">
+                        <label for="email" class="form-label" data-en="Your Email" data-ar="بريدك الإلكتروني">بريدك الإلكتروني</label>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder=" " id="subject">
+                        <label for="subject" class="form-label" data-en="Subject" data-ar="موضوع الرسالة">موضوع الرسالة</label>
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" placeholder=" " required rows="5" id="message"></textarea>
+                        <label for="message" class="form-label" data-en="Your Message" data-ar="تفاصيل المشروع أو الرسالة">تفاصيل المشروع أو الرسالة</label>
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <span data-en="Send via WhatsApp" data-ar="إرسال عبر واتساب">إرسال عبر واتساب</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">Omar<span>.</span></h3>
+                    <p class="footer-text" data-en="Passionate Full Stack Developer producing highly interactive, fast, and optimized systems." data-ar="مطور ويب متكامل شغوف ببناء برمجيات عالية الأداء والكفاءة والتفاعل.">
+                        مطور ويب متكامل شغوف ببناء برمجيات عالية الأداء والكفاءة والتفاعل.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                        <li><a href="#about" data-en="About" data-ar="عني">عني</a></li>
+                        <li><a href="#skills" data-en="Skills" data-ar="المهارات">المهارات</a></li>
+                        <li><a href="#projects" data-en="Projects" data-ar="المشاريع">المشاريع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect" data-ar="قنوات التواصل">قنوات التواصل</h4>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/omar-atef-al-shemi-79306536b" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/omar-atef-alshemi" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/201111262940" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> <span data-en="Omar Atef Al Shemi. All rights reserved." data-ar="عمر عاطف الشيمي. جميع الحقوق محفوظة.">عمر عاطف الشيمي. جميع الحقوق محفوظة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Badge & Button -->
+    <div class="whatsapp-widget-container" id="whatsappWidget">
+        <span class="whatsapp-badge" data-en="💬 Have a project? Let's chat!" data-ar="💬 هل لديك مشروع؟ تواصل معي!">💬 هل لديك مشروع؟ تواصل معي!</span>
+        <a href="https://wa.me/201111262940" class="whatsapp-float" target="_blank" aria-label="Contact on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll To Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
